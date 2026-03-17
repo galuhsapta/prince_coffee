@@ -1,0 +1,241 @@
+body {
+  font-size: .875rem;
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff;
+  color: #333;
+}
+
+.feather {
+  width: 16px;
+  height: 16px;
+  vertical-align: text-bottom;
+}
+
+.sidebar-sticky {
+  position: relative;
+  top: 0;
+  height: calc(100vh - 48px);
+  padding-top: .5rem;
+  overflow-x: hidden;
+  overflow-y: auto;
+  /* Scrollable contents if viewport is shorter than content. */
+}
+
+@supports ((position: -webkit-sticky) or (position: sticky)) {
+  .sidebar-sticky {
+    position: -webkit-sticky;
+    position: sticky;
+  }
+}
+
+.sidebar .nav-link {
+  font-weight: 500;
+  color: #333;
+}
+
+.sidebar .nav-link .feather {
+  margin-right: 4px;
+  color: #999;
+}
+
+.sidebar .nav-link.active {
+  color: #007bff;
+}
+
+.sidebar .nav-link:hover .feather,
+.sidebar .nav-link.active .feather {
+  color: inherit;
+}
+
+.sidebar-heading {
+  font-size: .75rem;
+  text-transform: uppercase;
+}
+
+footer {
+  background-color: #D2B8A3;
+  color: white;
+  padding: 30px 0;
+  text-align: center;
+}
+footer .social-icons a {
+  color: white;
+  margin: 0 10px;
+  font-size: 24px;
+  transition: color 0.3s;
+}
+footer .social-icons a:hover {
+  color: #f8c474;
+}
+footer p {
+  margin: 10px 0;
+}
+
+/*
+ * Content
+ */
+
+[role="main"] {
+  padding-top: 133px;
+  /* Space for fixed navbar */
+}
+
+@media (min-width: 768px) {
+  [role="main"] {
+    padding-top: 48px;
+    /* Space for fixed navbar */
+  }
+}
+
+.card2 {
+  width: 270px;
+  height: 170px;
+  perspective: 1000px;
+  margin-left: 3cm;
+  padding-left: 20px;
+}
+
+.card2-inner {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.999s;
+}
+
+.card2:hover .card2-inner {
+  transform: rotateY(180deg);
+}
+
+.card2-front,
+.card2-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+}
+
+.card2-front {
+  color: #fff;
+  display: flex;
+  align-items: center;
+  border: 5px solid #DE5499;
+  border-radius: 10px;
+  justify-content: center;
+  font-size: 24px;
+  transform: rotateY(0deg);
+}
+
+.card2-back {
+  background-color: #F08A5D;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  border: 10px solid #F08A5D;
+  border-radius: 10px;
+  justify-content: center;
+  font-size: 24px;
+  transform: rotateY(180deg);
+}
+
+
+.card1-client {
+  background: #2cb5a0;
+  width: 100rem;
+  padding-top: 25px;
+  padding-bottom: 25px;
+  padding-left: 20px;
+  padding-right: 20px;
+  border: 4px solid #7cdacc;
+  box-shadow: 0 6px 10px rgba(207, 212, 222, 1);
+  border-radius: 10px;
+  text-align: center;
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  transition: all 0.3s ease;
+}
+
+.card1-client:hover {
+  transform: translateY(-10px);
+}
+
+
+.name-client {
+  margin: 0;
+  margin-top: 20px;
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.name-client span {
+  display: block;
+  font-weight: 200;
+  font-size: 16px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .card1-client {
+    overflow: hidden;
+    object-fit: cover;
+    width: 5rem;
+    height: 5rem;
+    border-radius: 999px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+  }
+
+  .user-picture {
+    width: 5rem;
+    height: 5rem;
+  }
+
+  .name-client {
+    font-size: 16px;
+  }
+
+  .name-client span {
+    font-size: 14px;
+  }
+
+  .card2 {
+    width: 100%;
+    height: 150px;
+    margin-left: 0;
+  }
+
+  .card2-inner {
+    transform-style: preserve-3d;
+    transition: transform 0.5s;
+  }
+}
+
+@media (max-width: 480px) {
+  .card1-client {
+    width: 100%;
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
+
+  .user-picture {
+    width: 3rem;
+    height: 3rem;
+  }
+
+  .name-client {
+    font-size: 14px;
+  }
+
+  .name-client span {
+    font-size: 12px;
+  }
+
+  .card2 {
+    width: 100%;
+    height: 130px;
+    margin-left: 0;
+  }
+}
+
